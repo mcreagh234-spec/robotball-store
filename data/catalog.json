@@ -1,0 +1,206 @@
+{
+  "store": {
+    "name": "Robot Ball",
+    "currency": "USD",
+    "announcement": "🔥 Black Friday Sale — Up To 50% Off",
+    "support_email": "support@robotball.store",
+    "logo": "images/logo.png",
+    "theme": {
+      "primary": "#9CFB04",
+      "primary_dark": "#7ACC00",
+      "accent": "#111827"
+    },
+    "shipping": {
+      "label": "Standard Shipping (14–24 days after dispatch)",
+      "flat_fee_cents": 0,
+      "free_over_cents": 0
+    },
+    "socials": {
+      "tiktok": "",
+      "instagram": "",
+      "youtube": "",
+      "facebook": ""
+    },
+    "videos": [],
+    "reviews": [],
+    "featured_video": null,
+    "reviews_title": "",
+    "shipping_options": [
+      {
+        "id": "standard",
+        "label": "Free Shipping",
+        "eta": "14–24 days after dispatch",
+        "price_cents": 0
+      }
+    ],
+    "rating": null,
+    "analytics": {
+      "posthog_key": "phc_uiguxJ6TtNaLgZgPynTSQvzmDM93UK4mJm2x8Vcpo5ox",
+      "posthog_host": "https://us.i.posthog.com"
+    }
+  },
+  "products": [
+    {
+      "handle": "robot-ball-soccer-robot",
+      "featured": true,
+      "title": "Robot Ball™ — Kids Soccer Robot",
+      "urgency": "BLACK FRIDAY · 50% OFF",
+      "price_cents": 5999,
+      "compare_at_cents": 11999,
+      "images": [
+        "images/robotball-hero.jpg",
+        "images/robotball-features.jpg"
+      ],
+      "highlights": [
+        {
+          "icon": "😄",
+          "text": "Watch your kid's face light up — a real playmate that dribbles, dodges and chases back."
+        },
+        {
+          "icon": "📵",
+          "text": "Less screen time, more play — gets them off the couch and moving."
+        },
+        {
+          "icon": "🧑‍💻",
+          "text": "Your kid plays while you work — self-moving fun that keeps them busy for hours."
+        }
+      ],
+      "trust": [
+        "🚚 Free shipping",
+        "🔒 Secure checkout",
+        "🛡️ 90-day guarantee"
+      ],
+      "options": [],
+      "sold_out": [],
+      "rating": {
+        "value": 4.8,
+        "count": 10098
+      },
+      "bundles": {
+        "headline": "Choose Your Robot Ball Set",
+        "default": 2,
+        "tiers": [
+          {
+            "id": "one",
+            "qty": 1,
+            "title": "Buy one · save 50%",
+            "subtitle": "1 Robot Ball · charging cable · sensor ball · inflator",
+            "price_cents": 5999,
+            "compare_at_cents": 11999,
+            "gifts": []
+          },
+          {
+            "id": "two",
+            "qty": 2,
+            "title": "Buy two · extra 10% off",
+            "chip": "Save 10%",
+            "subtitle": "Two complete Robot Ball sets",
+            "badge": "MOST POPULAR",
+            "price_cents": 10799,
+            "compare_at_cents": 23998,
+            "gifts": []
+          },
+          {
+            "id": "three",
+            "qty": 3,
+            "title": "Family Set · extra 15% off",
+            "chip": "Save 15%",
+            "subtitle": "Three complete Robot Ball sets",
+            "badge": "BEST VALUE",
+            "price_cents": 15299,
+            "compare_at_cents": 35997,
+            "gifts": []
+          }
+        ],
+        "addons": [],
+        "gifts": {}
+      },
+      "reviews": [],
+      "tabs": [
+        {
+          "heading": "What You Get",
+          "html": "<p>Each set includes <strong>1 × Robot Ball, a sensor soccer ball, a ball inflator, a USB charging cable and a quick-start guide</strong> — everything your kid needs to start playing right out of the box.</p>"
+        },
+        {
+          "heading": "How It Works",
+          "html": "<p>Charge it, power it on and pick one of <strong>3 speed modes</strong>. Built-in sensors let the Robot Ball move, dodge and chase on its own — so your child always has a playmate, no app or pairing required.</p>"
+        },
+        {
+          "heading": "Who It's For",
+          "html": "<p>Built for kids ages 3+. Great indoors or outdoors, solo or with friends — the harder they play, the more the Robot Ball keeps up.</p>"
+        },
+        {
+          "heading": "Shipping Information",
+          "html": "<p>Orders are processed within <strong>2–4 business days</strong>. Estimated delivery is <strong>14–24 days after dispatch</strong>. You'll get tracking by email as soon as it ships.</p>"
+        }
+      ],
+      "description_html": "<p>Robot Ball is the self-moving soccer robot that turns any room or yard into a playground — 3 speed modes, smart sensors, and hours of active, screen-free fun.</p>",
+      "page": {
+        "infographic": {
+          "title": "One little robot. Hours of active play.",
+          "image": "images/robotball-features.jpg",
+          "features": [
+            {
+              "icon": "⚽",
+              "title": "A real playmate that moves on its own",
+              "text": "Smart sensors let the Robot Ball dribble, dodge and chase — so your kid always has something to chase back."
+            },
+            {
+              "icon": "⚡",
+              "title": "3 speed modes for every age",
+              "text": "Start slow for little ones and crank it up as they get faster — the ball keeps up with the game."
+            },
+            {
+              "icon": "🔋",
+              "title": "Rechargeable and ready to go",
+              "text": "A quick USB charge gives you long play sessions — no piles of batteries to replace."
+            },
+            {
+              "icon": "🏠",
+              "title": "Plays indoors or out",
+              "text": "Tough enough for the yard, smooth enough for the living room floor — play anywhere there's a little space."
+            }
+          ]
+        },
+        "cards": null,
+        "faq": null,
+        "gallery": null,
+        "reviews": []
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "What's included?",
+      "a": "Each set comes with 1 Robot Ball, a sensor soccer ball, a ball inflator, a USB charging cable and a quick-start guide — everything needed to start playing right away."
+    },
+    {
+      "q": "How does it help my child?",
+      "a": "Robot Ball gets kids up and moving with active, screen-free play. It acts like a real playmate — dribbling, dodging and chasing — which builds coordination and keeps them entertained for hours."
+    },
+    {
+      "q": "Where can we use it?",
+      "a": "Anywhere with a little space. It works great indoors on smooth floors and outdoors in the yard, solo or with friends."
+    },
+    {
+      "q": "What ages is it for?",
+      "a": "It's designed for kids ages 3 and up. With 3 speed modes, you can set it slow for younger kids and faster for older ones."
+    },
+    {
+      "q": "How long does the battery last?",
+      "a": "A full USB charge gives you long play sessions. When it runs low, just plug it back in — no disposable batteries needed."
+    },
+    {
+      "q": "What are my shipping options?",
+      "a": "We offer free standard shipping, with delivery in 14–24 days after your order is dispatched (processing takes 2–4 business days)."
+    },
+    {
+      "q": "What if my child doesn't love it?",
+      "a": "Robot Ball is backed by a 90-day guarantee. If it's not a hit, contact us and we'll help make it right."
+    },
+    {
+      "q": "How can I contact Robot Ball?",
+      "a": "Email support@robotball.store and our team will get back to you about your order."
+    }
+  ]
+}
