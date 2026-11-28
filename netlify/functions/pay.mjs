@@ -73,7 +73,7 @@ export default async (req) => {
 
   const order = {
     location_id: locationId,
-    reference_id: `RM-${Date.now().toString(36).toUpperCase()}`,
+    reference_id: `RB-${Date.now().toString(36).toUpperCase()}`,
     line_items: priced.lineItems,
     fulfillments: [{
       type: 'SHIPMENT', state: 'PROPOSED',
@@ -106,7 +106,7 @@ export default async (req) => {
     shipping_address: address,
     billing_address: { postal_code: clean(body.billingZip || a.zip, 20), country: address.country },
     reference_id: order.reference_id,
-    note: `RuffMission online order ${order.reference_id}`,
+    note: `Robot Ball online order ${order.reference_id}`,
   });
   if (!p.ok || !p.data.payment) {
     const code = p.data.errors?.[0]?.code;
